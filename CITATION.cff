@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software release and the paper below."
+title: "Fatigue vibration surrogate pipeline"
+abstract: >-
+  MATLAB pipeline that generates a synthetic fatigue dataset for non-Gaussian,
+  non-stationary random loading and trains a surrogate correction to classical
+  spectral damage estimates, with conformal prediction intervals and an explicit
+  domain-of-applicability check.
+type: software
+version: 1.1.0
+date-released: "2026-08-16"
+license: MIT
+repository-code: "https://github.com/erpalov/fatigue-vibration-surrogate"
+keywords:
+  - vibration fatigue
+  - non-Gaussian random loading
+  - non-stationary loading
+  - spectral damage estimation
+  - surrogate model
+  - conformal prediction
+  - domain of applicability
+  - rainflow counting
+authors:
+  - family-names: Erpalov
+    given-names: "A. V."
+    affiliation: "South Ural State University (National Research University), Chelyabinsk, Russian Federation"
+    email: erpalovav@susu.ru
+    orcid: "https://orcid.org/0000-0002-9669-9287"
+  - family-names: Khoroshevskiy
+    given-names: "K. A."
+    affiliation: "South Ural State University (National Research University), Chelyabinsk, Russian Federation"
+    orcid: "https://orcid.org/0009-0001-7298-477X"
+preferred-citation:
+  type: article
+  title: >-
+    Spectral fatigue damage under non-Gaussian, non-stationary random loading:
+    a scale-invariant surrogate correction with conformal prediction intervals
+  authors:
+    - family-names: Erpalov
+      given-names: "A. V."
+    - family-names: Khoroshevskiy
+      given-names: "K. A."
+  year: 2026
+  journal: "Probabilistic Engineering Mechanics"
+  # doi: "10.1016/j.probengmech.XXXX.XXXXXX"   # fill in after acceptance

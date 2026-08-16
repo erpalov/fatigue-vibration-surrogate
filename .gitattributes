@@ -1,0 +1,13 @@
+# Normalise line endings for text files, keep binaries untouched
+* text=auto
+
+*.m       text
+*.md      text
+*.cff     text
+*.txt     text
+*.csv     text
+
+*.mat     binary
+*.parquet binary
+*.png     binary
+*.pdf     binary
